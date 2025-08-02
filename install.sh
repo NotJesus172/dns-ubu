@@ -5,6 +5,7 @@ sudo apt-get update && sudo apt-get upgrade -y
 sudo apt-get install -y nala
 #   Add repos and install basic utilities:
 sudo add-apt-repository ppa:zhangsongcui3371/fastfetch
+
 sudo nala update && sudo nala upgrade -y
 sudo nala install -y fastfetch konsole sl curl wget
 #   Pihole install prompt:
